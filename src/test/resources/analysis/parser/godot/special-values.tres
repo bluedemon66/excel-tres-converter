@@ -1,0 +1,14 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://CardTable.gd" id="table_script"]
+[ext_resource type="Script" path="res://CardRow.gd" id="row_script"]
+
+[sub_resource type="Resource" id="Card_1"]
+script = ExtResource("row_script")
+Id = 1
+DisplayName = "Card with spaces"
+Notes = "Note = \"quote\" [tag]\nNext line"
+
+[resource]
+script = ExtResource("table_script")
+Rows = Array[ExtResource("row_script")]([SubResource("Card_1")])

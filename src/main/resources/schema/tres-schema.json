@@ -1,0 +1,74 @@
+{
+  "version": "2",
+  "types": [
+    {
+      "name": "CardTable",
+      "rowType": "CardRow",
+      "path": "script/cards/CardRow.cs",
+      "fields": [
+        {
+          "key": "Id",
+          "kind": "int",
+          "default": "1"
+        },
+        {
+          "key": "DisplayName",
+          "kind": "string",
+          "default": "\"新卡牌\""
+        },
+        {
+          "key": "TimeUse",
+          "kind": "int",
+          "default": "1"
+        },
+        {
+          "key": "Space",
+          "kind": "int",
+          "default": "1"
+        },
+        {
+          "key": "UseEnergyCost",
+          "kind": "int",
+          "default": "0"
+        },
+        {
+          "key": "BurnEnergyGain",
+          "kind": "int",
+          "default": "0"
+        },
+        {
+          "key": "AccentColor",
+          "kind": "color",
+          "default": "Color(1, 1, 1, 1)"
+        },
+        {
+          "key": "SigilNames",
+          "kind": "string",
+          "default": "\"\""
+        }
+      ]
+    },
+    {
+      "name": "CardTable",
+      "rowType": "CardRow",
+      "path": "CardRow.gd",
+      "fields": [
+        {
+          "key": "Id",
+          "kind": "int",
+          "default": "1"
+        },
+        {
+          "key": "DisplayName",
+          "kind": "string",
+          "default": "\"\""
+        },
+        {
+          "key": "Notes",
+          "kind": "string",
+          "default": "\"\""
+        }
+      ]
+    }
+  ]
+}

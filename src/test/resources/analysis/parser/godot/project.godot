@@ -1,0 +1,7 @@
+config_version=5
+
+[application]
+config/name="Parser Test Fixtures"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"

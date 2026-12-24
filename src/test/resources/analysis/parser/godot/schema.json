@@ -1,0 +1,15 @@
+{
+  "version": "2",
+  "types": [
+    {
+      "name": "CardTable",
+      "rowType": "CardRow",
+      "path": "CardRow.gd",
+      "fields": [
+        {"key": "Id", "kind": "int", "default": "1"},
+        {"key": "DisplayName", "kind": "string", "default": "\"\""},
+        {"key": "Notes", "kind": "string", "default": "\"\""}
+      ]
+    }
+  ]
+}

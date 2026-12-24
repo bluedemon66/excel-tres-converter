@@ -1,0 +1,13 @@
+/target/
+/docs/
+/doc/
+/samples/
+/tools/
+/output/
+/.idea/
+/.vscode/
+**/.godot/
+*.iml
+*.log
+/log.txt
+~$*.xlsx
